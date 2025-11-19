@@ -1,0 +1,247 @@
+/* Early 2000s (Clean Corporate / Intranet Look) Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Use a standard, clean, but slightly dated font like Verdana or Arial */
+    font-family: Verdana, Arial, sans-serif;
+    /* Very light, off-white background */
+    background: #eeeeee; 
+    color: #333;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 2rem;
+    /* Standard white block, thick visible border, no shadows */
+    background: white;
+    border: 3px solid #aaaaaa; 
+    border-radius: 0; /* Keep it square! */
+}
+
+h1 {
+    /* Classic bright link-blue */
+    color: #0000cc; 
+    text-align: left; /* Not always centered in this era */
+    margin-bottom: 1.5rem;
+    /* Thick, solid bottom divider */
+    border-bottom: 2px solid #0000cc; 
+    padding-bottom: 0.5rem;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+h2 {
+    color: #000080; /* Darker blue for secondary titles */
+}
+
+.challenges {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.challenge-card {
+    background: #fcfcfc; /* Very light background for contrast */
+    border: 1px solid #c0c0c0; /* Visible, medium border */
+    border-radius: 2px; /* Minimal rounding */
+    padding: 1.2rem;
+    transition: background 0.2s;
+}
+
+.challenge-card:hover {
+    transform: none; /* No movement */
+    background: #ffffcc; /* Simple yellow highlight on hover */
+    border-color: #ffcc00; 
+}
+
+.challenge-card h2 {
+    color: #000080;
+    margin-bottom: 0.8rem;
+    font-size: 16px;
+}
+
+.challenge-card p {
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+/* --- BUTTONS AND LINKS --- */
+
+.challenge-card a, button {
+    display: inline-block;
+    color: white;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 0; /* Square buttons */
+    border: 1px solid #1c7322; /* Flat border */
+    background: #4CAF50; /* Flat green */
+    transition: background 0.2s;
+    font-size: 12px;
+}
+
+.challenge-card a:hover, button:hover {
+    background: #3e8e41; /* Simple color change on hover */
+}
+
+form {
+    margin: 1.5rem 0;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 0.6rem;
+    background: #ffffff;
+    border: 1px solid #808080; /* Grey/silver border */
+    border-radius: 0;
+    color: #333;
+    font-size: 0.9rem;
+    margin-bottom: 0.8rem;
+    box-shadow: none;
+}
+
+/* Button overrides for Moo Say */
+.cow-form button {
+    background: #cc0000; /* Flat Red */
+    border-color: #990000;
+}
+.cow-form button:hover {
+    background: #ff3333;
+}
+
+.output {
+    background: #f0f0f0; /* Light gray code background */
+    border: 1px dashed #808080; /* Dashed or simple solid border */
+    border-radius: 0;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.output pre {
+    color: #333;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+}
+
+/* Flag/Alert style (simple bright colors) */
+.flag, .flag-box {
+    background: #e6f3ff;
+    border: 2px solid #0000cc;
+    border-radius: 0;
+    padding: 1rem;
+    margin: 1rem 0;
+    color: #0000cc;
+    font-weight: bold;
+    text-align: center;
+    font-family: Verdana, sans-serif;
+    box-shadow: none;
+}
+
+.error, .access-denied {
+    color: #ff0000; /* Pure red text */
+    background: #ffeeee; /* Very light red background */
+    border: 1px solid #ff0000;
+    padding: 0.8rem;
+    border-radius: 0;
+    text-align: center;
+    margin: 1rem 0;
+    font-weight: bold;
+}
+
+a {
+    color: #0000cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- Specific Element Styles --- */
+
+.cow-subtitle {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.cow-ascii:hover pre {
+    animation: none; /* Remove modern animation */
+    color: #cc0000; /* Simple color change on hover */
+}
+
+/* Feedback System Styles */
+.feedback-form, .feedback-wall, .admin-content, .user-info {
+    background: #ffffff;
+    border: 1px solid #b0b0b0;
+    border-radius: 0;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: none;
+}
+
+.feedback-item {
+    background: #f7f7f7;
+    border: 1px solid #d0d0d0;
+    border-radius: 0;
+    padding: 0.8rem;
+    margin-bottom: 0.8rem;
+}
+
+.feedback-meta {
+    color: #666;
+    font-size: 0.85rem;
+    margin-bottom: 0.4rem;
+}
+
+.feedback-content {
+    color: #333;
+    line-height: 1.4;
+}
+
+/* Admin Panel Roles */
+.role-admin {
+    color: #008000;
+    font-weight: bold;
+}
+
+.role-user {
+    color: #666;
+}
+
+/* Navigation */
+.navigation {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.nav-btn {
+    background: #e0e0e0;
+    color: #333;
+    padding: 0.6rem 1.2rem;
+    border-radius: 0;
+    text-decoration: none;
+    transition: background 0.2s;
+    border: 1px solid #a0a0a0;
+}
+
+.nav-btn:hover {
+    background: #d0d0d0;
+    text-decoration: none;
+}
+
+/* Status indicators */
+.status-active {
+    color: #008000;
+}
+
+.status-inactive {
+    color: #cc0000;
+}

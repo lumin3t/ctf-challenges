@@ -1,0 +1,1 @@
+flag{xss_4l3rt_m4st3r_2024}
